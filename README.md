@@ -6,6 +6,6 @@ App feito em React Native com Expo usa a câmera do celular para tirar fotos e m
 
 Tecnologia: câmera (expo-camera)
 
-Snack: https://snack.expo.dev/@flaviol/b5d9ef
+Snack: https://snack.expo.dev/@flaviol/camera
 
 Flavio josé Rego da Silva Junior - M:01790691
